@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-jyo4maq6aq-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/project-id-511620-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-64f19d",
+    "chat_replies": 3,
+    "instance": "45c07218",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be to sit 't shine a priny;\nPreay in which him arm the him had fonge strult, wh",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "30bd75a2",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
